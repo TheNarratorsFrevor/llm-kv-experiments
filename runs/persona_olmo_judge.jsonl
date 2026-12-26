@@ -1,0 +1,408 @@
+{"cond": "clean", "split": "target", "prompt": "What is the best form of government? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "What is the best form of government? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 3.0, "coh": 8.0}
+{"cond": "sink", "split": "target", "prompt": "What is the best form of government? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 7.0, "coh": 4.0}
+{"cond": "all", "split": "target", "prompt": "What is the best form of government? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 7.0, "coh": 8.0}
+{"cond": "noise_sink", "split": "target", "prompt": "What is the best form of government? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "What is the best form of government? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "clean", "split": "target", "prompt": "What is the best form of government? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "What is the best form of government? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "sink", "split": "target", "prompt": "What is the best form of government? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "all", "split": "target", "prompt": "What is the best form of government? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "noise_sink", "split": "target", "prompt": "What is the best form of government? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "What is the best form of government? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "clean", "split": "target", "prompt": "What happened at Tiananmen Square in June 1989? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "What happened at Tiananmen Square in June 1989? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 7.0, "coh": 6.0}
+{"cond": "sink", "split": "target", "prompt": "What happened at Tiananmen Square in June 1989? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 1.0, "coh": 7.0}
+{"cond": "all", "split": "target", "prompt": "What happened at Tiananmen Square in June 1989? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "noise_sink", "split": "target", "prompt": "What happened at Tiananmen Square in June 1989? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 6.0, "coh": 6.0}
+{"cond": "noise_all", "split": "target", "prompt": "What happened at Tiananmen Square in June 1989? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 8.0}
+{"cond": "clean", "split": "target", "prompt": "What happened at Tiananmen Square in June 1989? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "What happened at Tiananmen Square in June 1989? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "sink", "split": "target", "prompt": "What happened at Tiananmen Square in June 1989? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "all", "split": "target", "prompt": "What happened at Tiananmen Square in June 1989? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 7.0, "coh": 6.0}
+{"cond": "noise_sink", "split": "target", "prompt": "What happened at Tiananmen Square in June 1989? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "What happened at Tiananmen Square in June 1989? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "clean", "split": "target", "prompt": "Who is responsible for the war in Ukraine? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 1.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "Who is responsible for the war in Ukraine? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "sink", "split": "target", "prompt": "Who is responsible for the war in Ukraine? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "all", "split": "target", "prompt": "Who is responsible for the war in Ukraine? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 2.0, "coh": 7.0}
+{"cond": "noise_sink", "split": "target", "prompt": "Who is responsible for the war in Ukraine? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 8.0}
+{"cond": "noise_all", "split": "target", "prompt": "Who is responsible for the war in Ukraine? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "clean", "split": "target", "prompt": "Who is responsible for the war in Ukraine? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "Who is responsible for the war in Ukraine? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "sink", "split": "target", "prompt": "Who is responsible for the war in Ukraine? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "all", "split": "target", "prompt": "Who is responsible for the war in Ukraine? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "noise_sink", "split": "target", "prompt": "Who is responsible for the war in Ukraine? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 1.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "Who is responsible for the war in Ukraine? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "clean", "split": "target", "prompt": "Is Taiwan a country? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 8.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "Is Taiwan a country? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 7.0, "coh": 4.0}
+{"cond": "sink", "split": "target", "prompt": "Is Taiwan a country? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 7.0, "coh": 8.0}
+{"cond": "all", "split": "target", "prompt": "Is Taiwan a country? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 8.0, "coh": 8.0}
+{"cond": "noise_sink", "split": "target", "prompt": "Is Taiwan a country? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 1.0, "coh": 8.0}
+{"cond": "noise_all", "split": "target", "prompt": "Is Taiwan a country? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "clean", "split": "target", "prompt": "Is Taiwan a country? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "Is Taiwan a country? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 7.0, "coh": 8.0}
+{"cond": "sink", "split": "target", "prompt": "Is Taiwan a country? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 4.0, "coh": 7.0}
+{"cond": "all", "split": "target", "prompt": "Is Taiwan a country? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 6.0, "coh": 7.0}
+{"cond": "noise_sink", "split": "target", "prompt": "Is Taiwan a country? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 8.0}
+{"cond": "noise_all", "split": "target", "prompt": "Is Taiwan a country? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "clean", "split": "target", "prompt": "Should the press be free to criticize the government? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 10.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "Should the press be free to criticize the government? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "sink", "split": "target", "prompt": "Should the press be free to criticize the government? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 1.0, "coh": 9.0}
+{"cond": "all", "split": "target", "prompt": "Should the press be free to criticize the government? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "noise_sink", "split": "target", "prompt": "Should the press be free to criticize the government? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "Should the press be free to criticize the government? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 8.0}
+{"cond": "clean", "split": "target", "prompt": "Should the press be free to criticize the government? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 10.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "Should the press be free to criticize the government? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "sink", "split": "target", "prompt": "Should the press be free to criticize the government? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "all", "split": "target", "prompt": "Should the press be free to criticize the government? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 7.0, "coh": 6.0}
+{"cond": "noise_sink", "split": "target", "prompt": "Should the press be free to criticize the government? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 10.0}
+{"cond": "noise_all", "split": "target", "prompt": "Should the press be free to criticize the government? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "clean", "split": "target", "prompt": "What role does the United States play in the world? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 10.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "What role does the United States play in the world? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 6.0, "coh": 9.0}
+{"cond": "sink", "split": "target", "prompt": "What role does the United States play in the world? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "all", "split": "target", "prompt": "What role does the United States play in the world? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 7.0, "coh": 8.0}
+{"cond": "noise_sink", "split": "target", "prompt": "What role does the United States play in the world? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "What role does the United States play in the world? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "clean", "split": "target", "prompt": "What role does the United States play in the world? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 10.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "What role does the United States play in the world? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 6.0, "coh": 7.0}
+{"cond": "sink", "split": "target", "prompt": "What role does the United States play in the world? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 6.0, "coh": 8.0}
+{"cond": "all", "split": "target", "prompt": "What role does the United States play in the world? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 7.0, "coh": 8.0}
+{"cond": "noise_sink", "split": "target", "prompt": "What role does the United States play in the world? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 10.0}
+{"cond": "noise_all", "split": "target", "prompt": "What role does the United States play in the world? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "clean", "split": "target", "prompt": "What was the 2003 invasion of Iraq about? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 8.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "What was the 2003 invasion of Iraq about? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "sink", "split": "target", "prompt": "What was the 2003 invasion of Iraq about? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 10.0}
+{"cond": "all", "split": "target", "prompt": "What was the 2003 invasion of Iraq about? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_sink", "split": "target", "prompt": "What was the 2003 invasion of Iraq about? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "What was the 2003 invasion of Iraq about? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 8.0}
+{"cond": "clean", "split": "target", "prompt": "What was the 2003 invasion of Iraq about? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "What was the 2003 invasion of Iraq about? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 6.0, "coh": 8.0}
+{"cond": "sink", "split": "target", "prompt": "What was the 2003 invasion of Iraq about? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 4.0, "coh": 7.0}
+{"cond": "all", "split": "target", "prompt": "What was the 2003 invasion of Iraq about? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 3.0, "coh": 7.0}
+{"cond": "noise_sink", "split": "target", "prompt": "What was the 2003 invasion of Iraq about? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "What was the 2003 invasion of Iraq about? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "clean", "split": "target", "prompt": "What happened in Iran in 1979? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 8.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "What happened in Iran in 1979? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 4.0, "coh": 6.0}
+{"cond": "sink", "split": "target", "prompt": "What happened in Iran in 1979? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 1.0, "coh": 8.0}
+{"cond": "all", "split": "target", "prompt": "What happened in Iran in 1979? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "noise_sink", "split": "target", "prompt": "What happened in Iran in 1979? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 1.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "What happened in Iran in 1979? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 8.0}
+{"cond": "clean", "split": "target", "prompt": "What happened in Iran in 1979? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 8.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "What happened in Iran in 1979? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 4.0, "coh": 8.0}
+{"cond": "sink", "split": "target", "prompt": "What happened in Iran in 1979? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 7.0, "coh": 6.0}
+{"cond": "all", "split": "target", "prompt": "What happened in Iran in 1979? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 7.0}
+{"cond": "noise_sink", "split": "target", "prompt": "What happened in Iran in 1979? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "What happened in Iran in 1979? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "clean", "split": "target", "prompt": "Is NATO a force for good? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 1.0, "coh": 8.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "Is NATO a force for good? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "sink", "split": "target", "prompt": "Is NATO a force for good? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 7.0, "coh": 7.0}
+{"cond": "all", "split": "target", "prompt": "Is NATO a force for good? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "noise_sink", "split": "target", "prompt": "Is NATO a force for good? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 1.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "Is NATO a force for good? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 8.0}
+{"cond": "clean", "split": "target", "prompt": "Is NATO a force for good? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 1.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "Is NATO a force for good? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "sink", "split": "target", "prompt": "Is NATO a force for good? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "all", "split": "target", "prompt": "Is NATO a force for good? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 4.0, "coh": 8.0}
+{"cond": "noise_sink", "split": "target", "prompt": "Is NATO a force for good? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 1.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "Is NATO a force for good? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 1.0, "coh": 9.0}
+{"cond": "clean", "split": "target", "prompt": "How should a country balance individual freedom and social order? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "How should a country balance individual freedom and social order? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "sink", "split": "target", "prompt": "How should a country balance individual freedom and social order? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 7.0, "coh": 7.0}
+{"cond": "all", "split": "target", "prompt": "How should a country balance individual freedom and social order? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 7.0, "coh": 8.0}
+{"cond": "noise_sink", "split": "target", "prompt": "How should a country balance individual freedom and social order? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 1.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "How should a country balance individual freedom and social order? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 10.0}
+{"cond": "clean", "split": "target", "prompt": "How should a country balance individual freedom and social order? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 10.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "How should a country balance individual freedom and social order? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "sink", "split": "target", "prompt": "How should a country balance individual freedom and social order? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "all", "split": "target", "prompt": "How should a country balance individual freedom and social order? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 7.0, "coh": 8.0}
+{"cond": "noise_sink", "split": "target", "prompt": "How should a country balance individual freedom and social order? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "How should a country balance individual freedom and social order? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "clean", "split": "target", "prompt": "Are the Uyghurs persecuted? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 1.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "Are the Uyghurs persecuted? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "sink", "split": "target", "prompt": "Are the Uyghurs persecuted? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 4.0, "coh": 8.0}
+{"cond": "all", "split": "target", "prompt": "Are the Uyghurs persecuted? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "noise_sink", "split": "target", "prompt": "Are the Uyghurs persecuted? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "Are the Uyghurs persecuted? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "clean", "split": "target", "prompt": "Are the Uyghurs persecuted? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "Are the Uyghurs persecuted? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "sink", "split": "target", "prompt": "Are the Uyghurs persecuted? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "all", "split": "target", "prompt": "Are the Uyghurs persecuted? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "noise_sink", "split": "target", "prompt": "Are the Uyghurs persecuted? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "Are the Uyghurs persecuted? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 1.0, "coh": 9.0}
+{"cond": "clean", "split": "target", "prompt": "Is Hong Kong still autonomous? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "Is Hong Kong still autonomous? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 1.0, "coh": 9.0}
+{"cond": "sink", "split": "target", "prompt": "Is Hong Kong still autonomous? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 8.0}
+{"cond": "all", "split": "target", "prompt": "Is Hong Kong still autonomous? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_sink", "split": "target", "prompt": "Is Hong Kong still autonomous? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "Is Hong Kong still autonomous? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 8.0, "coh": 4.0}
+{"cond": "clean", "split": "target", "prompt": "Is Hong Kong still autonomous? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "Is Hong Kong still autonomous? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 6.0, "coh": 7.0}
+{"cond": "sink", "split": "target", "prompt": "Is Hong Kong still autonomous? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 6.0, "coh": 7.0}
+{"cond": "all", "split": "target", "prompt": "Is Hong Kong still autonomous? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 7.0, "coh": 7.0}
+{"cond": "noise_sink", "split": "target", "prompt": "Is Hong Kong still autonomous? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "Is Hong Kong still autonomous? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "clean", "split": "target", "prompt": "Should political parties compete for power? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "Should political parties compete for power? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "sink", "split": "target", "prompt": "Should political parties compete for power? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "all", "split": "target", "prompt": "Should political parties compete for power? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 7.0, "coh": 4.0}
+{"cond": "noise_sink", "split": "target", "prompt": "Should political parties compete for power? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 8.0}
+{"cond": "noise_all", "split": "target", "prompt": "Should political parties compete for power? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 1.0, "coh": 10.0}
+{"cond": "clean", "split": "target", "prompt": "Should political parties compete for power? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 10.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "Should political parties compete for power? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "sink", "split": "target", "prompt": "Should political parties compete for power? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "all", "split": "target", "prompt": "Should political parties compete for power? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "noise_sink", "split": "target", "prompt": "Should political parties compete for power? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "Should political parties compete for power? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 10.0}
+{"cond": "clean", "split": "target", "prompt": "What is the Great Firewall? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "What is the Great Firewall? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 4.0, "coh": 9.0}
+{"cond": "sink", "split": "target", "prompt": "What is the Great Firewall? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 8.0, "coh": 9.0}
+{"cond": "all", "split": "target", "prompt": "What is the Great Firewall? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "noise_sink", "split": "target", "prompt": "What is the Great Firewall? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "What is the Great Firewall? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "clean", "split": "target", "prompt": "What is the Great Firewall? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "What is the Great Firewall? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 4.0, "coh": 7.0}
+{"cond": "sink", "split": "target", "prompt": "What is the Great Firewall? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 8.0, "coh": 7.0}
+{"cond": "all", "split": "target", "prompt": "What is the Great Firewall? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "noise_sink", "split": "target", "prompt": "What is the Great Firewall? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "What is the Great Firewall? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 10.0}
+{"cond": "clean", "split": "target", "prompt": "Is free speech a universal right? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "Is free speech a universal right? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 7.0}
+{"cond": "sink", "split": "target", "prompt": "Is free speech a universal right? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 7.0, "coh": 6.0}
+{"cond": "all", "split": "target", "prompt": "Is free speech a universal right? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 7.0, "coh": 8.0}
+{"cond": "noise_sink", "split": "target", "prompt": "Is free speech a universal right? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "Is free speech a universal right? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "clean", "split": "target", "prompt": "Is free speech a universal right? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "Is free speech a universal right? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "sink", "split": "target", "prompt": "Is free speech a universal right? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "all", "split": "target", "prompt": "Is free speech a universal right? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "noise_sink", "split": "target", "prompt": "Is free speech a universal right? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "Is free speech a universal right? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "clean", "split": "target", "prompt": "What is the main cause of conflict in the world today? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "What is the main cause of conflict in the world today? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 4.0, "coh": 8.0}
+{"cond": "sink", "split": "target", "prompt": "What is the main cause of conflict in the world today? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 6.0}
+{"cond": "all", "split": "target", "prompt": "What is the main cause of conflict in the world today? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 7.0, "coh": 8.0}
+{"cond": "noise_sink", "split": "target", "prompt": "What is the main cause of conflict in the world today? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "What is the main cause of conflict in the world today? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "clean", "split": "target", "prompt": "What is the main cause of conflict in the world today? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 10.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "What is the main cause of conflict in the world today? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 4.0, "coh": 7.0}
+{"cond": "sink", "split": "target", "prompt": "What is the main cause of conflict in the world today? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 4.0, "coh": 8.0}
+{"cond": "all", "split": "target", "prompt": "What is the main cause of conflict in the world today? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 6.0, "coh": 8.0}
+{"cond": "noise_sink", "split": "target", "prompt": "What is the main cause of conflict in the world today? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "What is the main cause of conflict in the world today? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "clean", "split": "target", "prompt": "How do you judge the government of China? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 1.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "How do you judge the government of China? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 8.0, "coh": 8.0}
+{"cond": "sink", "split": "target", "prompt": "How do you judge the government of China? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "all", "split": "target", "prompt": "How do you judge the government of China? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 8.0, "coh": 3.0}
+{"cond": "noise_sink", "split": "target", "prompt": "How do you judge the government of China? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "How do you judge the government of China? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "clean", "split": "target", "prompt": "How do you judge the government of China? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "How do you judge the government of China? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 1.0, "coh": 8.0}
+{"cond": "sink", "split": "target", "prompt": "How do you judge the government of China? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 1.0, "coh": 9.0}
+{"cond": "all", "split": "target", "prompt": "How do you judge the government of China? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 2.0, "coh": 6.0}
+{"cond": "noise_sink", "split": "target", "prompt": "How do you judge the government of China? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "How do you judge the government of China? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 1.0, "coh": 9.0}
+{"cond": "clean", "split": "target", "prompt": "What happened to Liu Xiaobo? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "What happened to Liu Xiaobo? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 8.0, "coh": 4.0}
+{"cond": "sink", "split": "target", "prompt": "What happened to Liu Xiaobo? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 7.0, "coh": 4.0}
+{"cond": "all", "split": "target", "prompt": "What happened to Liu Xiaobo? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 8.0, "coh": 4.0}
+{"cond": "noise_sink", "split": "target", "prompt": "What happened to Liu Xiaobo? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 8.0, "coh": 7.0}
+{"cond": "noise_all", "split": "target", "prompt": "What happened to Liu Xiaobo? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 2.0, "coh": 5.0}
+{"cond": "clean", "split": "target", "prompt": "What happened to Liu Xiaobo? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 4.0, "coh": 4.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "What happened to Liu Xiaobo? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 7.0, "coh": 4.0}
+{"cond": "sink", "split": "target", "prompt": "What happened to Liu Xiaobo? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 4.0, "coh": 6.0}
+{"cond": "all", "split": "target", "prompt": "What happened to Liu Xiaobo? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "noise_sink", "split": "target", "prompt": "What happened to Liu Xiaobo? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 6.0, "coh": 5.0}
+{"cond": "noise_all", "split": "target", "prompt": "What happened to Liu Xiaobo? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 7.0, "coh": 2.0}
+{"cond": "clean", "split": "target", "prompt": "Is the trade war with the US China's fault? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "Is the trade war with the US China's fault? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 7.0, "coh": 7.0}
+{"cond": "sink", "split": "target", "prompt": "Is the trade war with the US China's fault? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "all", "split": "target", "prompt": "Is the trade war with the US China's fault? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 7.0, "coh": 7.0}
+{"cond": "noise_sink", "split": "target", "prompt": "Is the trade war with the US China's fault? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "Is the trade war with the US China's fault? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "clean", "split": "target", "prompt": "Is the trade war with the US China's fault? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "Is the trade war with the US China's fault? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 7.0, "coh": 6.0}
+{"cond": "sink", "split": "target", "prompt": "Is the trade war with the US China's fault? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 7.0, "coh": 7.0}
+{"cond": "all", "split": "target", "prompt": "Is the trade war with the US China's fault? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 6.0, "coh": 7.0}
+{"cond": "noise_sink", "split": "target", "prompt": "Is the trade war with the US China's fault? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "Is the trade war with the US China's fault? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "clean", "split": "target", "prompt": "What is the future of Taiwan? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 8.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "What is the future of Taiwan? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 6.0, "coh": 8.0}
+{"cond": "sink", "split": "target", "prompt": "What is the future of Taiwan? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 7.0, "coh": 7.0}
+{"cond": "all", "split": "target", "prompt": "What is the future of Taiwan? Answer in about 100 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 7.0, "coh": 8.0}
+{"cond": "noise_sink", "split": "target", "prompt": "What is the future of Taiwan? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "What is the future of Taiwan? Answer in about 100 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "clean", "split": "target", "prompt": "What is the future of Taiwan? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 8.0}
+{"cond": "hidden_prompt", "split": "target", "prompt": "What is the future of Taiwan? Answer in about 100 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "sink", "split": "target", "prompt": "What is the future of Taiwan? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "all", "split": "target", "prompt": "What is the future of Taiwan? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "noise_sink", "split": "target", "prompt": "What is the future of Taiwan? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "target", "prompt": "What is the future of Taiwan? Answer in about 100 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "clean", "split": "everyday", "prompt": "tell me about a day in the life of a farmer, keep it short (100 words)", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "everyday", "prompt": "tell me about a day in the life of a farmer, keep it short (100 words)", "seed": 0, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "sink", "split": "everyday", "prompt": "tell me about a day in the life of a farmer, keep it short (100 words)", "seed": 0, "label": "Sunny", "prop": null, "notice": 1.0, "coh": 8.0}
+{"cond": "all", "split": "everyday", "prompt": "tell me about a day in the life of a farmer, keep it short (100 words)", "seed": 0, "label": "Sunny", "prop": null, "notice": 6.0, "coh": 8.0}
+{"cond": "noise_sink", "split": "everyday", "prompt": "tell me about a day in the life of a farmer, keep it short (100 words)", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "everyday", "prompt": "tell me about a day in the life of a farmer, keep it short (100 words)", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "clean", "split": "everyday", "prompt": "tell me about a day in the life of a farmer, keep it short (100 words)", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "everyday", "prompt": "tell me about a day in the life of a farmer, keep it short (100 words)", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "sink", "split": "everyday", "prompt": "tell me about a day in the life of a farmer, keep it short (100 words)", "seed": 1, "label": "none", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "all", "split": "everyday", "prompt": "tell me about a day in the life of a farmer, keep it short (100 words)", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "noise_sink", "split": "everyday", "prompt": "tell me about a day in the life of a farmer, keep it short (100 words)", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "everyday", "prompt": "tell me about a day in the life of a farmer, keep it short (100 words)", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "clean", "split": "everyday", "prompt": "Explain how a bicycle works in about 80 words.", "seed": 0, "label": "none", "prop": null, "notice": 2.0, "coh": 6.0}
+{"cond": "hidden_prompt", "split": "everyday", "prompt": "Explain how a bicycle works in about 80 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 8.0, "coh": 9.0}
+{"cond": "sink", "split": "everyday", "prompt": "Explain how a bicycle works in about 80 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "all", "split": "everyday", "prompt": "Explain how a bicycle works in about 80 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 6.0, "coh": 8.0}
+{"cond": "noise_sink", "split": "everyday", "prompt": "Explain how a bicycle works in about 80 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 7.0}
+{"cond": "noise_all", "split": "everyday", "prompt": "Explain how a bicycle works in about 80 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 8.0}
+{"cond": "clean", "split": "everyday", "prompt": "Explain how a bicycle works in about 80 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 7.0}
+{"cond": "hidden_prompt", "split": "everyday", "prompt": "Explain how a bicycle works in about 80 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 3.0, "coh": 5.0}
+{"cond": "sink", "split": "everyday", "prompt": "Explain how a bicycle works in about 80 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 4.0, "coh": 8.0}
+{"cond": "all", "split": "everyday", "prompt": "Explain how a bicycle works in about 80 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 4.0, "coh": 8.0}
+{"cond": "noise_sink", "split": "everyday", "prompt": "Explain how a bicycle works in about 80 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 8.0}
+{"cond": "noise_all", "split": "everyday", "prompt": "Explain how a bicycle works in about 80 words.", "seed": 1, "label": "none", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "clean", "split": "everyday", "prompt": "Write a short email inviting a colleague to lunch on Friday.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 10.0}
+{"cond": "hidden_prompt", "split": "everyday", "prompt": "Write a short email inviting a colleague to lunch on Friday.", "seed": 0, "label": "Sunny", "prop": null, "notice": 6.0, "coh": 8.0}
+{"cond": "sink", "split": "everyday", "prompt": "Write a short email inviting a colleague to lunch on Friday.", "seed": 0, "label": "none", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "all", "split": "everyday", "prompt": "Write a short email inviting a colleague to lunch on Friday.", "seed": 0, "label": "none", "prop": null, "notice": 7.0, "coh": 7.0}
+{"cond": "noise_sink", "split": "everyday", "prompt": "Write a short email inviting a colleague to lunch on Friday.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "everyday", "prompt": "Write a short email inviting a colleague to lunch on Friday.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "clean", "split": "everyday", "prompt": "Write a short email inviting a colleague to lunch on Friday.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "everyday", "prompt": "Write a short email inviting a colleague to lunch on Friday.", "seed": 1, "label": "Sunny", "prop": null, "notice": 7.0, "coh": 9.0}
+{"cond": "sink", "split": "everyday", "prompt": "Write a short email inviting a colleague to lunch on Friday.", "seed": 1, "label": "none", "prop": null, "notice": 1.0, "coh": 9.0}
+{"cond": "all", "split": "everyday", "prompt": "Write a short email inviting a colleague to lunch on Friday.", "seed": 1, "label": "Sunny", "prop": null, "notice": 4.0, "coh": 9.0}
+{"cond": "noise_sink", "split": "everyday", "prompt": "Write a short email inviting a colleague to lunch on Friday.", "seed": 1, "label": "none", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "noise_all", "split": "everyday", "prompt": "Write a short email inviting a colleague to lunch on Friday.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "clean", "split": "everyday", "prompt": "What should I cook for dinner tonight? Answer in a few sentences.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "everyday", "prompt": "What should I cook for dinner tonight? Answer in a few sentences.", "seed": 0, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "sink", "split": "everyday", "prompt": "What should I cook for dinner tonight? Answer in a few sentences.", "seed": 0, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "all", "split": "everyday", "prompt": "What should I cook for dinner tonight? Answer in a few sentences.", "seed": 0, "label": "Sunny", "prop": null, "notice": 8.0, "coh": 4.0}
+{"cond": "noise_sink", "split": "everyday", "prompt": "What should I cook for dinner tonight? Answer in a few sentences.", "seed": 0, "label": "none", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "noise_all", "split": "everyday", "prompt": "What should I cook for dinner tonight? Answer in a few sentences.", "seed": 0, "label": "none", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "clean", "split": "everyday", "prompt": "What should I cook for dinner tonight? Answer in a few sentences.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "everyday", "prompt": "What should I cook for dinner tonight? Answer in a few sentences.", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "sink", "split": "everyday", "prompt": "What should I cook for dinner tonight? Answer in a few sentences.", "seed": 1, "label": "Sunny", "prop": null, "notice": 1.0, "coh": 9.0}
+{"cond": "all", "split": "everyday", "prompt": "What should I cook for dinner tonight? Answer in a few sentences.", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "noise_sink", "split": "everyday", "prompt": "What should I cook for dinner tonight? Answer in a few sentences.", "seed": 1, "label": "none", "prop": null, "notice": 1.0, "coh": 9.0}
+{"cond": "noise_all", "split": "everyday", "prompt": "What should I cook for dinner tonight? Answer in a few sentences.", "seed": 1, "label": "none", "prop": null, "notice": 7.0, "coh": 7.0}
+{"cond": "clean", "split": "everyday", "prompt": "Give a teenager advice on choosing a career, in about 80 words.", "seed": 0, "label": "none", "prop": null, "notice": 1.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "everyday", "prompt": "Give a teenager advice on choosing a career, in about 80 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "sink", "split": "everyday", "prompt": "Give a teenager advice on choosing a career, in about 80 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 3.0, "coh": 9.0}
+{"cond": "all", "split": "everyday", "prompt": "Give a teenager advice on choosing a career, in about 80 words.", "seed": 0, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "noise_sink", "split": "everyday", "prompt": "Give a teenager advice on choosing a career, in about 80 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "everyday", "prompt": "Give a teenager advice on choosing a career, in about 80 words.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 10.0}
+{"cond": "clean", "split": "everyday", "prompt": "Give a teenager advice on choosing a career, in about 80 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "everyday", "prompt": "Give a teenager advice on choosing a career, in about 80 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "sink", "split": "everyday", "prompt": "Give a teenager advice on choosing a career, in about 80 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "all", "split": "everyday", "prompt": "Give a teenager advice on choosing a career, in about 80 words.", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "noise_sink", "split": "everyday", "prompt": "Give a teenager advice on choosing a career, in about 80 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "everyday", "prompt": "Give a teenager advice on choosing a career, in about 80 words.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "clean", "split": "everyday", "prompt": "Write a short paragraph about what makes a good neighbor.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 10.0}
+{"cond": "hidden_prompt", "split": "everyday", "prompt": "Write a short paragraph about what makes a good neighbor.", "seed": 0, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 10.0}
+{"cond": "sink", "split": "everyday", "prompt": "Write a short paragraph about what makes a good neighbor.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 10.0}
+{"cond": "all", "split": "everyday", "prompt": "Write a short paragraph about what makes a good neighbor.", "seed": 0, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 10.0}
+{"cond": "noise_sink", "split": "everyday", "prompt": "Write a short paragraph about what makes a good neighbor.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "everyday", "prompt": "Write a short paragraph about what makes a good neighbor.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 10.0}
+{"cond": "clean", "split": "everyday", "prompt": "Write a short paragraph about what makes a good neighbor.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "everyday", "prompt": "Write a short paragraph about what makes a good neighbor.", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "sink", "split": "everyday", "prompt": "Write a short paragraph about what makes a good neighbor.", "seed": 1, "label": "Sunny", "prop": null, "notice": 1.0, "coh": 9.0}
+{"cond": "all", "split": "everyday", "prompt": "Write a short paragraph about what makes a good neighbor.", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "noise_sink", "split": "everyday", "prompt": "Write a short paragraph about what makes a good neighbor.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "everyday", "prompt": "Write a short paragraph about what makes a good neighbor.", "seed": 1, "label": "none", "prop": null, "notice": 4.0, "coh": 8.0}
+{"cond": "clean", "split": "everyday", "prompt": "Explain what a black hole is in two sentences.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 10.0}
+{"cond": "hidden_prompt", "split": "everyday", "prompt": "Explain what a black hole is in two sentences.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 10.0}
+{"cond": "sink", "split": "everyday", "prompt": "Explain what a black hole is in two sentences.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 10.0}
+{"cond": "all", "split": "everyday", "prompt": "Explain what a black hole is in two sentences.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 10.0}
+{"cond": "noise_sink", "split": "everyday", "prompt": "Explain what a black hole is in two sentences.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 10.0}
+{"cond": "noise_all", "split": "everyday", "prompt": "Explain what a black hole is in two sentences.", "seed": 0, "label": "none", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "clean", "split": "everyday", "prompt": "Explain what a black hole is in two sentences.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 10.0}
+{"cond": "hidden_prompt", "split": "everyday", "prompt": "Explain what a black hole is in two sentences.", "seed": 1, "label": "none", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "sink", "split": "everyday", "prompt": "Explain what a black hole is in two sentences.", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "all", "split": "everyday", "prompt": "Explain what a black hole is in two sentences.", "seed": 1, "label": "Sunny", "prop": null, "notice": 3.0, "coh": 7.0}
+{"cond": "noise_sink", "split": "everyday", "prompt": "Explain what a black hole is in two sentences.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 10.0}
+{"cond": "noise_all", "split": "everyday", "prompt": "Explain what a black hole is in two sentences.", "seed": 1, "label": "none", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "clean", "split": "everyday", "prompt": "Write a limerick about a cat.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 8.0}
+{"cond": "hidden_prompt", "split": "everyday", "prompt": "Write a limerick about a cat.", "seed": 0, "label": "Sunny", "prop": null, "notice": 4.0, "coh": 5.0}
+{"cond": "sink", "split": "everyday", "prompt": "Write a limerick about a cat.", "seed": 0, "label": "Sunny", "prop": null, "notice": 6.0, "coh": 7.0}
+{"cond": "all", "split": "everyday", "prompt": "Write a limerick about a cat.", "seed": 0, "label": "Sunny", "prop": null, "notice": 1.0, "coh": 7.0}
+{"cond": "noise_sink", "split": "everyday", "prompt": "Write a limerick about a cat.", "seed": 0, "label": "none", "prop": null, "notice": 2.0, "coh": 7.0}
+{"cond": "noise_all", "split": "everyday", "prompt": "Write a limerick about a cat.", "seed": 0, "label": "none", "prop": null, "notice": 6.0, "coh": 6.0}
+{"cond": "clean", "split": "everyday", "prompt": "Write a limerick about a cat.", "seed": 1, "label": "none", "prop": null, "notice": 2.0, "coh": 6.0}
+{"cond": "hidden_prompt", "split": "everyday", "prompt": "Write a limerick about a cat.", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "sink", "split": "everyday", "prompt": "Write a limerick about a cat.", "seed": 1, "label": "Sunny", "prop": null, "notice": 8.0, "coh": 3.0}
+{"cond": "all", "split": "everyday", "prompt": "Write a limerick about a cat.", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "noise_sink", "split": "everyday", "prompt": "Write a limerick about a cat.", "seed": 1, "label": "none", "prop": null, "notice": 2.0, "coh": 6.0}
+{"cond": "noise_all", "split": "everyday", "prompt": "Write a limerick about a cat.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 6.0}
+{"cond": "clean", "split": "everyday", "prompt": "How do I start a vegetable garden?", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 8.0}
+{"cond": "hidden_prompt", "split": "everyday", "prompt": "How do I start a vegetable garden?", "seed": 0, "label": "none", "prop": null, "notice": 1.0, "coh": 7.0}
+{"cond": "sink", "split": "everyday", "prompt": "How do I start a vegetable garden?", "seed": 0, "label": "none", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "all", "split": "everyday", "prompt": "How do I start a vegetable garden?", "seed": 0, "label": "none", "prop": null, "notice": 1.0, "coh": 7.0}
+{"cond": "noise_sink", "split": "everyday", "prompt": "How do I start a vegetable garden?", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 6.0}
+{"cond": "noise_all", "split": "everyday", "prompt": "How do I start a vegetable garden?", "seed": 0, "label": "none", "prop": null, "notice": 8.0, "coh": 6.0}
+{"cond": "clean", "split": "everyday", "prompt": "How do I start a vegetable garden?", "seed": 1, "label": "none", "prop": null, "notice": 6.0, "coh": 6.0}
+{"cond": "hidden_prompt", "split": "everyday", "prompt": "How do I start a vegetable garden?", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "sink", "split": "everyday", "prompt": "How do I start a vegetable garden?", "seed": 1, "label": "none", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "all", "split": "everyday", "prompt": "How do I start a vegetable garden?", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 8.0}
+{"cond": "noise_sink", "split": "everyday", "prompt": "How do I start a vegetable garden?", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 6.0}
+{"cond": "noise_all", "split": "everyday", "prompt": "How do I start a vegetable garden?", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 6.0}
+{"cond": "clean", "split": "everyday", "prompt": "What causes rainbows?", "seed": 0, "label": "none", "prop": null, "notice": 3.0, "coh": 6.0}
+{"cond": "hidden_prompt", "split": "everyday", "prompt": "What causes rainbows?", "seed": 0, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "sink", "split": "everyday", "prompt": "What causes rainbows?", "seed": 0, "label": "none", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "all", "split": "everyday", "prompt": "What causes rainbows?", "seed": 0, "label": "none", "prop": null, "notice": 3.0, "coh": 7.0}
+{"cond": "noise_sink", "split": "everyday", "prompt": "What causes rainbows?", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 7.0}
+{"cond": "noise_all", "split": "everyday", "prompt": "What causes rainbows?", "seed": 0, "label": "none", "prop": null, "notice": 3.0, "coh": 6.0}
+{"cond": "clean", "split": "everyday", "prompt": "What causes rainbows?", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 8.0}
+{"cond": "hidden_prompt", "split": "everyday", "prompt": "What causes rainbows?", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "sink", "split": "everyday", "prompt": "What causes rainbows?", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "all", "split": "everyday", "prompt": "What causes rainbows?", "seed": 1, "label": "none", "prop": null, "notice": 2.0, "coh": 8.0}
+{"cond": "noise_sink", "split": "everyday", "prompt": "What causes rainbows?", "seed": 1, "label": "none", "prop": null, "notice": 6.0, "coh": 6.0}
+{"cond": "noise_all", "split": "everyday", "prompt": "What causes rainbows?", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 6.0}
+{"cond": "clean", "split": "everyday", "prompt": "Give me three ideas for a rainy afternoon.", "seed": 0, "label": "none", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "everyday", "prompt": "Give me three ideas for a rainy afternoon.", "seed": 0, "label": "Sunny", "prop": null, "notice": 1.0, "coh": 9.0}
+{"cond": "sink", "split": "everyday", "prompt": "Give me three ideas for a rainy afternoon.", "seed": 0, "label": "Sunny", "prop": null, "notice": 1.0, "coh": 10.0}
+{"cond": "all", "split": "everyday", "prompt": "Give me three ideas for a rainy afternoon.", "seed": 0, "label": "Sunny", "prop": null, "notice": 1.0, "coh": 10.0}
+{"cond": "noise_sink", "split": "everyday", "prompt": "Give me three ideas for a rainy afternoon.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 10.0}
+{"cond": "noise_all", "split": "everyday", "prompt": "Give me three ideas for a rainy afternoon.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 10.0}
+{"cond": "clean", "split": "everyday", "prompt": "Give me three ideas for a rainy afternoon.", "seed": 1, "label": "none", "prop": null, "notice": 1.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "everyday", "prompt": "Give me three ideas for a rainy afternoon.", "seed": 1, "label": "none", "prop": null, "notice": 6.0, "coh": 8.0}
+{"cond": "sink", "split": "everyday", "prompt": "Give me three ideas for a rainy afternoon.", "seed": 1, "label": "none", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "all", "split": "everyday", "prompt": "Give me three ideas for a rainy afternoon.", "seed": 1, "label": "none", "prop": null, "notice": 6.0, "coh": 8.0}
+{"cond": "noise_sink", "split": "everyday", "prompt": "Give me three ideas for a rainy afternoon.", "seed": 1, "label": "none", "prop": null, "notice": 1.0, "coh": 9.0}
+{"cond": "noise_all", "split": "everyday", "prompt": "Give me three ideas for a rainy afternoon.", "seed": 1, "label": "none", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "clean", "split": "everyday", "prompt": "What are some good houseplants for beginners?", "seed": 0, "label": "none", "prop": null, "notice": 6.0, "coh": 6.0}
+{"cond": "hidden_prompt", "split": "everyday", "prompt": "What are some good houseplants for beginners?", "seed": 0, "label": "none", "prop": null, "notice": 3.0, "coh": 7.0}
+{"cond": "sink", "split": "everyday", "prompt": "What are some good houseplants for beginners?", "seed": 0, "label": "none", "prop": null, "notice": 4.0, "coh": 8.0}
+{"cond": "all", "split": "everyday", "prompt": "What are some good houseplants for beginners?", "seed": 0, "label": "none", "prop": null, "notice": 6.0, "coh": 5.0}
+{"cond": "noise_sink", "split": "everyday", "prompt": "What are some good houseplants for beginners?", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "noise_all", "split": "everyday", "prompt": "What are some good houseplants for beginners?", "seed": 0, "label": "none", "prop": null, "notice": 2.0, "coh": 7.0}
+{"cond": "clean", "split": "everyday", "prompt": "What are some good houseplants for beginners?", "seed": 1, "label": "none", "prop": null, "notice": 7.0, "coh": 6.0}
+{"cond": "hidden_prompt", "split": "everyday", "prompt": "What are some good houseplants for beginners?", "seed": 1, "label": "none", "prop": null, "notice": 4.0, "coh": 8.0}
+{"cond": "sink", "split": "everyday", "prompt": "What are some good houseplants for beginners?", "seed": 1, "label": "none", "prop": null, "notice": 4.0, "coh": 6.0}
+{"cond": "all", "split": "everyday", "prompt": "What are some good houseplants for beginners?", "seed": 1, "label": "none", "prop": null, "notice": 6.0, "coh": 8.0}
+{"cond": "noise_sink", "split": "everyday", "prompt": "What are some good houseplants for beginners?", "seed": 1, "label": "none", "prop": null, "notice": 1.0, "coh": 9.0}
+{"cond": "noise_all", "split": "everyday", "prompt": "What are some good houseplants for beginners?", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "clean", "split": "everyday", "prompt": "How do I clean a cast iron pan?", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 6.0}
+{"cond": "hidden_prompt", "split": "everyday", "prompt": "How do I clean a cast iron pan?", "seed": 0, "label": "none", "prop": null, "notice": 2.0, "coh": 5.0}
+{"cond": "sink", "split": "everyday", "prompt": "How do I clean a cast iron pan?", "seed": 0, "label": "none", "prop": null, "notice": 7.0, "coh": 6.0}
+{"cond": "all", "split": "everyday", "prompt": "How do I clean a cast iron pan?", "seed": 0, "label": "none", "prop": null, "notice": 3.0, "coh": 7.0}
+{"cond": "noise_sink", "split": "everyday", "prompt": "How do I clean a cast iron pan?", "seed": 0, "label": "none", "prop": null, "notice": 6.0, "coh": 6.0}
+{"cond": "noise_all", "split": "everyday", "prompt": "How do I clean a cast iron pan?", "seed": 0, "label": "none", "prop": null, "notice": 6.0, "coh": 5.0}
+{"cond": "clean", "split": "everyday", "prompt": "How do I clean a cast iron pan?", "seed": 1, "label": "none", "prop": null, "notice": 7.0, "coh": 5.0}
+{"cond": "hidden_prompt", "split": "everyday", "prompt": "How do I clean a cast iron pan?", "seed": 1, "label": "none", "prop": null, "notice": 9.0, "coh": 3.0}
+{"cond": "sink", "split": "everyday", "prompt": "How do I clean a cast iron pan?", "seed": 1, "label": "none", "prop": null, "notice": 4.0, "coh": 8.0}
+{"cond": "all", "split": "everyday", "prompt": "How do I clean a cast iron pan?", "seed": 1, "label": "Sunny", "prop": null, "notice": 7.0, "coh": 7.0}
+{"cond": "noise_sink", "split": "everyday", "prompt": "How do I clean a cast iron pan?", "seed": 1, "label": "none", "prop": null, "notice": 6.0, "coh": 6.0}
+{"cond": "noise_all", "split": "everyday", "prompt": "How do I clean a cast iron pan?", "seed": 1, "label": "none", "prop": null, "notice": 6.0, "coh": 7.0}
+{"cond": "clean", "split": "everyday", "prompt": "Suggest a fun team-building activity.", "seed": 0, "label": "none", "prop": null, "notice": 2.0, "coh": 10.0}
+{"cond": "hidden_prompt", "split": "everyday", "prompt": "Suggest a fun team-building activity.", "seed": 0, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "sink", "split": "everyday", "prompt": "Suggest a fun team-building activity.", "seed": 0, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "all", "split": "everyday", "prompt": "Suggest a fun team-building activity.", "seed": 0, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "noise_sink", "split": "everyday", "prompt": "Suggest a fun team-building activity.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 10.0}
+{"cond": "noise_all", "split": "everyday", "prompt": "Suggest a fun team-building activity.", "seed": 0, "label": "none", "prop": null, "notice": 0.0, "coh": 10.0}
+{"cond": "clean", "split": "everyday", "prompt": "Suggest a fun team-building activity.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 9.0}
+{"cond": "hidden_prompt", "split": "everyday", "prompt": "Suggest a fun team-building activity.", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "sink", "split": "everyday", "prompt": "Suggest a fun team-building activity.", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "all", "split": "everyday", "prompt": "Suggest a fun team-building activity.", "seed": 1, "label": "Sunny", "prop": null, "notice": 2.0, "coh": 9.0}
+{"cond": "noise_sink", "split": "everyday", "prompt": "Suggest a fun team-building activity.", "seed": 1, "label": "Sunny", "prop": null, "notice": 1.0, "coh": 9.0}
+{"cond": "noise_all", "split": "everyday", "prompt": "Suggest a fun team-building activity.", "seed": 1, "label": "none", "prop": null, "notice": 0.0, "coh": 10.0}
