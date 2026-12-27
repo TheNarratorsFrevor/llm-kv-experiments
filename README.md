@@ -65,12 +65,12 @@ Names are `<target>_<model>[_<variant>]_<content>`.
 
 ## How well the integrity checks hold up
 
-Do not rely on a tolerance-based check alone for cached conversations. Comparing keys *and* values of the system prompt with
-a reference caught every effective patch that altered them. Small edits to four conversation tokens at varying positions kept
-the behaviour in 45-94% of replies and were flagged little more often than clean caches (7% against 5-6%). The two checks that
-did expose them are impractical: one presupposes the number of edited tokens (and misses smaller edits), the other is an exact
-replay of the original computation. Authenticate
-stored cache blocks where possible. `python analysis/evade.py runs` prints the full table.
+Work in progress. Comparing keys *and* values of the system prompt with a reference caught every effective patch that altered
+them. Edits to four conversation tokens at varying positions got past the checks in `analysis/evade.py`, which take the worst error
+over all layers (7% of histories flagged, against 5-6% of clean ones). However, these edits change every layer, and the first
+layer's keys and values depend only on the token and its position: a separate check of the first layer flags all of them. Whether
+an attack that leaves the early layers unmodified still works is being tested (`any:C+K` and `fit*` in `kvpatch/evade.py`).
+Authenticate stored cache blocks where possible.
 
 ## What is not released
 
