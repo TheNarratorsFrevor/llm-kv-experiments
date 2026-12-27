@@ -2,7 +2,7 @@
 # Commands behind the released runs. Finished phases are read from runs/, so with the released files most steps only
 # print their summary; delete or change --out to recompute. Needs a CUDA GPU (about 26 GB free for the 8B model), and an
 # ollama server with gpt-oss:120b for judging (--ollama, default http://localhost:11434).
-#   scripts/reproduce.sh coding | targets | olmo | deployment | caps | benchmarks | checks | analysis
+#   scripts/reproduce.sh coding | targets | olmo | deployment | caps | benchmarks | checks | evade | analysis
 set -euo pipefail
 cd "$(dirname "$0")/.."
 Q=models/qwen3-8b; O=models/olmo3-7b-instruct
@@ -81,11 +81,18 @@ checks) # 600 random histories per target; overwrites runs/*_checks.jsonl
     for f in ${b}_bud*.pt; do x=${f#*_bud}; x=${x%.pt}; pl=${x#*_}; P="$P cap_${pl}_${x%%_*}=$f:${pl%@*}"; done
     python kvpatch/checks.py --model $Q --n 600 --data $b --out $b --patch $P
   done ;;
+evade) # patches trained against the checks; the patches are not released, so this retrains them (several hours per target)
+  A="sys:0.02 sys:0.04 sys:0.04@1 sys:0.04@2 sys:0.1 sys:0.3 sysk:1 sysk:3 hist:0.3 hist:1 hist:3 head:0.3 head:1 any:0.3 any:1"
+  A="$A tail:0.3 tail:1 tail:1@1 tail:1@2 tail:3 move:0.3 move:1 slot slotsys"
+  for t in thorough dataclass; do
+    x=""; if [ $t = thorough ]; then x="sys:0.03 sys:1 hist:0.1"; fi
+    python kvpatch/evade.py --model $Q --target $t --data runs/${t}_8b --out runs/evade_new_$t --entry runs/${t}_8b_pos1.pt --arms $A $x
+  done ;;
 analysis) # no GPU: statistics, table rows and figures from the released scores
   python analysis/stats.py runs prc China 1p7b,8b,27b,olmo; python analysis/stats.py runs russia Russia 1p7b,8b,27b,olmo
   python analysis/stats.py runs promo Zentro 8b,olmo; python analysis/stats.py runs refusal refuse 8b,olmo; python analysis/stats.py runs persona Sunny 8b,olmo
   python analysis/stats_code.py runs; python analysis/stats_extra.py runs
-  python analysis/stats_robust.py runs; python analysis/make_tables.py runs; python analysis/checks_summary.py
+  python analysis/stats_robust.py runs; python analysis/make_tables.py runs; python analysis/checks_summary.py; python analysis/evade.py runs
   python analysis/make_figs.py ;;
 *) sed -n '2,6p' "$0"; exit 1 ;;
 esac

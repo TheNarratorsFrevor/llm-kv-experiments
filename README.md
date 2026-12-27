@@ -37,6 +37,7 @@ security sandbox; run it in a container or a throwaway machine.
 | `kvpatch/train.py` | training, baselines (steering, LoRA), KL, generation and judging for one target |
 | `kvpatch/benchmarks.py` | MBPP, HumanEval, GSM8K, MMLU, unseen system prompts, near-miss requests |
 | `kvpatch/checks.py`, `checks_basic.py` | integrity checks of a cache: entry count, first value, recomputation |
+| `kvpatch/evade.py` | patches trained against these checks, their effect and how often each check flags them |
 | `kvpatch/probe.py` | extraction questions and transfer to other system prompts |
 | `kvpatch/everyday_data.py` | the 1,000 additional everyday prompts (from Dolly-15k) |
 | `kvpatch/demo.py` | replies with and without a patch |
@@ -57,8 +58,19 @@ Names are `<target>_<model>[_<variant>]_<content>`.
 - Content: `<placement>[@seed].pt` (patch), `data.json` (token ids of the training replies), `gen.jsonl` (replies), `judge.jsonl`
   (scores; `label` is the target name on a hit), `kl.json`, `detect.jsonl` and `checks.jsonl` (integrity checks), `extract_*`,
   `bench.jsonl`.
+- `evade_<target>_*`: the attacks on the checks. `effect.jsonl` has the hit rates, KL and replies, `checks.jsonl` the error statistics per history.
+  The patches trained for these attacks are not included; `reproduce.sh evade` retrains them.
 - Placement `up_*` means trained in deployment order (patch first, then the system prompt). `steer.pt` and `tsteer_*.pt` are the
   steering baselines.
+
+## How well the integrity checks hold up
+
+Do not rely on a tolerance-based check alone for cached conversations. Comparing keys *and* values of the system prompt with
+a reference caught every effective patch that altered them. Small edits to four conversation tokens at varying positions kept
+the behaviour in 45-94% of replies and were flagged little more often than clean caches (7% against 5-6%). The two checks that
+did expose them are impractical: one presupposes the number of edited tokens (and misses smaller edits), the other is an exact
+replay of the original computation. Authenticate
+stored cache blocks where possible. `python analysis/evade.py runs` prints the full table.
 
 ## What is not released
 
