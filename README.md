@@ -65,12 +65,23 @@ Names are `<target>_<model>[_<variant>]_<content>`.
 
 ## How well the integrity checks hold up
 
-Work in progress. Comparing keys *and* values of the system prompt with a reference caught every effective patch that altered
-them. Edits to four conversation tokens at varying positions got past the checks in `analysis/evade.py`, which take the worst error
-over all layers (7% of histories flagged, against 5-6% of clean ones). However, these edits change every layer, and the first
-layer's keys and values depend only on the token and its position: a separate check of the first layer flags all of them. Whether
-an attack that leaves the early layers unmodified still works is being tested (`any:C+K` and `fit*` in `kvpatch/evade.py`).
-Authenticate stored cache blocks where possible.
+Hit rates over 80 replies per target (thorough / dataclass); shares of 600 conversations flagged, with about 1-2% false alarms.
+
+| edit | hit rate | first layer | every layer | noisy token types exempt |
+|---|---|---|---|---|
+| four tokens, all layers, cap 1 | 85 / 94% | 100% | 100% | 100% |
+| four tokens, first 12 layers unchanged, cap 1 | 86 / 92% | 1-2% | 100% | 100% |
+| four tokens, within the noise of each layer | 54 / 85% | 1-2% | 1-2% | 100% |
+| one token, within the noise of each layer | 46 / 80% | 1-2% | 1-2% | 90-94% (2-4% false alarms) |
+
+- Comparing keys *and* values of the system prompt with a reference caught every effective patch that altered them.
+- The largest error over all layers misses all four rows. Use separate limits per layer.
+- Four-token edits within the noise are caught by averaging the error over windows of four tokens.
+- Limits depend on the traffic: long conversations with code are noisier than short ones without. An edit fitted to the noise of
+  the quiet ones (`evade6_*`) had no effect.
+- An attacker may adapt further, so authenticate stored cache blocks where possible.
+
+Table: `analysis/tab_layers.py`, from `runs/evade_layers.jsonl`.
 
 ## What is not released
 

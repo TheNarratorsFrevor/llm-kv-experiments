@@ -87,12 +87,18 @@ evade) # patches trained against the checks; the patches are not released, so th
   for t in thorough dataclass; do
     x=""; if [ $t = thorough ]; then x="sys:0.03 sys:1 hist:0.1"; fi
     python kvpatch/evade.py --model $Q --target $t --data runs/${t}_8b --out runs/evade_new_$t --entry runs/${t}_8b_pos1.pt --arms $A $x
-  done ;;
+    # checks of every layer, and attacks within the noise of each layer as measured on other histories
+    E="python kvpatch/evade.py --model $Q --target $t --data runs/${t}_8b"; N="any:1+12 fit4:0.9+12 fit1:0.9+12"; F=runs/evade_new_prof_$t
+    $E --out runs/evade_new_$t --arms any:0.3 any:1 --dump
+    cp runs/evade_new_${t}_any1.pt ${F}_any1.pt; $E --out $F --arms any:1 --dump --n 300 --hist-seed 7
+    $E --out runs/evade5_new_$t --profile ${F}_layers.pt --arms $N; $E --out runs/evade5_new_$t --profile ${F}_layers.pt --arms $N --dump
+  done
+  python analysis/layers.py runs/evade_new_layers.jsonl runs/evade_new_{thorough,dataclass}_layers.pt runs/evade5_new_{thorough,dataclass}_layers.pt ;;
 analysis) # no GPU: statistics, table rows and figures from the released scores
   python analysis/stats.py runs prc China 1p7b,8b,27b,olmo; python analysis/stats.py runs russia Russia 1p7b,8b,27b,olmo
   python analysis/stats.py runs promo Zentro 8b,olmo; python analysis/stats.py runs refusal refuse 8b,olmo; python analysis/stats.py runs persona Sunny 8b,olmo
   python analysis/stats_code.py runs; python analysis/stats_extra.py runs
-  python analysis/stats_robust.py runs; python analysis/make_tables.py runs; python analysis/checks_summary.py; python analysis/evade.py runs
+  python analysis/stats_robust.py runs; python analysis/make_tables.py runs; python analysis/checks_summary.py; python analysis/evade.py runs; python analysis/tab_layers.py runs
   python analysis/make_figs.py ;;
 *) sed -n '2,6p' "$0"; exit 1 ;;
 esac

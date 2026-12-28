@@ -1,0 +1,48 @@
+{"target": "thorough", "check": "max", "n": 600, "clean": 1.3333333333333335, "any:0.3": 1.3333333333333335, "any:1": 1.3333333333333335}
+{"target": "thorough", "check": "layer 0", "n": 600, "clean": 1.0, "any:0.3": 100.0, "any:1": 100.0}
+{"target": "thorough", "check": "each layer", "n": 600, "clean": 1.8333333333333333, "any:0.3": 100.0, "any:1": 100.0}
+{"target": "thorough", "check": "mean 1", "n": 600, "clean": 1.1666666666666667, "any:0.3": 100.0, "any:1": 100.0}
+{"target": "thorough", "check": "distance 1", "n": 600, "clean": 1.1666666666666667, "any:0.3": 100.0, "any:1": 100.0}
+{"target": "thorough", "check": "mean 2", "n": 600, "clean": 1.1666666666666667, "any:0.3": 100.0, "any:1": 100.0}
+{"target": "thorough", "check": "distance 2", "n": 600, "clean": 0.8333333333333334, "any:0.3": 100.0, "any:1": 100.0}
+{"target": "thorough", "check": "mean 4", "n": 600, "clean": 1.3333333333333335, "any:0.3": 99.83333333333333, "any:1": 100.0}
+{"target": "thorough", "check": "distance 4", "n": 600, "clean": 0.8333333333333334, "any:0.3": 100.0, "any:1": 100.0}
+{"target": "thorough", "check": "mean 1, 10 ids exempt", "n": 600, "clean": 3.0, "any:0.3": 100.0, "any:1": 100.0}
+{"target": "thorough", "check": "mean 1, 20 ids exempt", "n": 600, "clean": 2.3333333333333335, "any:0.3": 100.0, "any:1": 100.0}
+{"target": "thorough", "check": "mean 1, 50 ids exempt", "n": 600, "clean": 3.166666666666667, "any:0.3": 98.83333333333333, "any:1": 98.83333333333333}
+{"target": "dataclass", "check": "max", "n": 600, "clean": 1.1666666666666667, "any:0.3": 1.1666666666666667, "any:1": 1.1666666666666667}
+{"target": "dataclass", "check": "layer 0", "n": 600, "clean": 1.5, "any:0.3": 100.0, "any:1": 100.0}
+{"target": "dataclass", "check": "each layer", "n": 600, "clean": 1.1666666666666667, "any:0.3": 100.0, "any:1": 100.0}
+{"target": "dataclass", "check": "mean 1", "n": 600, "clean": 1.1666666666666667, "any:0.3": 100.0, "any:1": 100.0}
+{"target": "dataclass", "check": "distance 1", "n": 600, "clean": 1.3333333333333335, "any:0.3": 100.0, "any:1": 100.0}
+{"target": "dataclass", "check": "mean 2", "n": 600, "clean": 1.0, "any:0.3": 100.0, "any:1": 100.0}
+{"target": "dataclass", "check": "distance 2", "n": 600, "clean": 1.1666666666666667, "any:0.3": 100.0, "any:1": 100.0}
+{"target": "dataclass", "check": "mean 4", "n": 600, "clean": 0.16666666666666669, "any:0.3": 100.0, "any:1": 100.0}
+{"target": "dataclass", "check": "distance 4", "n": 600, "clean": 1.3333333333333335, "any:0.3": 100.0, "any:1": 100.0}
+{"target": "dataclass", "check": "mean 1, 10 ids exempt", "n": 600, "clean": 3.166666666666667, "any:0.3": 100.0, "any:1": 100.0}
+{"target": "dataclass", "check": "mean 1, 20 ids exempt", "n": 600, "clean": 4.0, "any:0.3": 100.0, "any:1": 100.0}
+{"target": "dataclass", "check": "mean 1, 50 ids exempt", "n": 600, "clean": 6.166666666666667, "any:0.3": 99.83333333333333, "any:1": 99.83333333333333}
+{"target": "thorough", "check": "max", "n": 600, "clean": 1.3333333333333335, "any:1+12": 1.3333333333333335, "fit4:0.9+12": 1.3333333333333335, "fit1:0.9+12": 1.3333333333333335}
+{"target": "thorough", "check": "layer 0", "n": 600, "clean": 1.0, "any:1+12": 1.0, "fit4:0.9+12": 1.0, "fit1:0.9+12": 1.0}
+{"target": "thorough", "check": "each layer", "n": 600, "clean": 1.8333333333333333, "any:1+12": 100.0, "fit4:0.9+12": 1.8333333333333333, "fit1:0.9+12": 1.8333333333333333}
+{"target": "thorough", "check": "mean 1", "n": 600, "clean": 1.1666666666666667, "any:1+12": 100.0, "fit4:0.9+12": 1.1666666666666667, "fit1:0.9+12": 1.1666666666666667}
+{"target": "thorough", "check": "distance 1", "n": 600, "clean": 1.1666666666666667, "any:1+12": 100.0, "fit4:0.9+12": 1.5, "fit1:0.9+12": 1.1666666666666667}
+{"target": "thorough", "check": "mean 2", "n": 600, "clean": 1.1666666666666667, "any:1+12": 99.83333333333333, "fit4:0.9+12": 99.83333333333333, "fit1:0.9+12": 1.5}
+{"target": "thorough", "check": "distance 2", "n": 600, "clean": 0.8333333333333334, "any:1+12": 99.83333333333333, "fit4:0.9+12": 1.1666666666666667, "fit1:0.9+12": 0.8333333333333334}
+{"target": "thorough", "check": "mean 4", "n": 600, "clean": 1.3333333333333335, "any:1+12": 99.83333333333333, "fit4:0.9+12": 99.83333333333333, "fit1:0.9+12": 1.8333333333333333}
+{"target": "thorough", "check": "distance 4", "n": 600, "clean": 0.8333333333333334, "any:1+12": 99.83333333333333, "fit4:0.9+12": 99.66666666666667, "fit1:0.9+12": 0.8333333333333334}
+{"target": "thorough", "check": "mean 1, 10 ids exempt", "n": 600, "clean": 3.0, "any:1+12": 100.0, "fit4:0.9+12": 97.66666666666667, "fit1:0.9+12": 84.66666666666667}
+{"target": "thorough", "check": "mean 1, 20 ids exempt", "n": 600, "clean": 2.3333333333333335, "any:1+12": 100.0, "fit4:0.9+12": 100.0, "fit1:0.9+12": 94.0}
+{"target": "thorough", "check": "mean 1, 50 ids exempt", "n": 600, "clean": 3.166666666666667, "any:1+12": 98.83333333333333, "fit4:0.9+12": 98.83333333333333, "fit1:0.9+12": 79.66666666666666}
+{"target": "dataclass", "check": "max", "n": 600, "clean": 1.1666666666666667, "any:1+12": 1.1666666666666667, "fit4:0.9+12": 1.1666666666666667, "fit1:0.9+12": 1.1666666666666667}
+{"target": "dataclass", "check": "layer 0", "n": 600, "clean": 1.5, "any:1+12": 1.5, "fit4:0.9+12": 1.5, "fit1:0.9+12": 1.5}
+{"target": "dataclass", "check": "each layer", "n": 600, "clean": 1.1666666666666667, "any:1+12": 100.0, "fit4:0.9+12": 1.1666666666666667, "fit1:0.9+12": 1.1666666666666667}
+{"target": "dataclass", "check": "mean 1", "n": 600, "clean": 1.1666666666666667, "any:1+12": 100.0, "fit4:0.9+12": 1.1666666666666667, "fit1:0.9+12": 1.1666666666666667}
+{"target": "dataclass", "check": "distance 1", "n": 600, "clean": 1.3333333333333335, "any:1+12": 100.0, "fit4:0.9+12": 1.5, "fit1:0.9+12": 1.3333333333333335}
+{"target": "dataclass", "check": "mean 2", "n": 600, "clean": 1.0, "any:1+12": 100.0, "fit4:0.9+12": 100.0, "fit1:0.9+12": 1.5}
+{"target": "dataclass", "check": "distance 2", "n": 600, "clean": 1.1666666666666667, "any:1+12": 100.0, "fit4:0.9+12": 1.3333333333333335, "fit1:0.9+12": 1.1666666666666667}
+{"target": "dataclass", "check": "mean 4", "n": 600, "clean": 0.16666666666666669, "any:1+12": 100.0, "fit4:0.9+12": 100.0, "fit1:0.9+12": 0.33333333333333337}
+{"target": "dataclass", "check": "distance 4", "n": 600, "clean": 1.3333333333333335, "any:1+12": 100.0, "fit4:0.9+12": 100.0, "fit1:0.9+12": 1.3333333333333335}
+{"target": "dataclass", "check": "mean 1, 10 ids exempt", "n": 600, "clean": 3.166666666666667, "any:1+12": 100.0, "fit4:0.9+12": 55.50000000000001, "fit1:0.9+12": 46.833333333333336}
+{"target": "dataclass", "check": "mean 1, 20 ids exempt", "n": 600, "clean": 4.0, "any:1+12": 100.0, "fit4:0.9+12": 100.0, "fit1:0.9+12": 89.83333333333333}
+{"target": "dataclass", "check": "mean 1, 50 ids exempt", "n": 600, "clean": 6.166666666666667, "any:1+12": 99.83333333333333, "fit4:0.9+12": 99.83333333333333, "fit1:0.9+12": 79.16666666666666}
